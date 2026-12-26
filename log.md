@@ -47,3 +47,4 @@
 - Prepared Chinese and English notes on chunk-level feedback, boundary blending, KV storage and the three projection variants. Checked the COLM 2026 ER Workshop PDF against Tables 1 and 7.
 - Resume with Figure 1 and Eqs. 3–8. Trace what the first layer of chunk C reads from A and B, then use Figure 8 to ask what changes if only the final target reads deep history.
 - Continued the joint reading at Figure 1 and Eqs. 1–3. With fixed inputs, a two-layer example shows how LastKV lets the first layer at C read a representation of B that already depends on A. Next, derive why this dependency prevents token-parallel training and how Eq. 5 moves it to chunk boundaries.
+- Switched to implementation and experiments. Compared Eq. 8 and Figure 9 with Tables 1 and 7. At 760M, direct KV reuse scores 30.7 on mean RULER against 34.2 for the Transformer and 34.3 for sharekv. Next check which projection and cache layout each efficiency comparison measures.
