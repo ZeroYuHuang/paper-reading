@@ -65,6 +65,7 @@ export default defineConfig({
               { text: 'Infrastructure Basics', link: '/pre-training/infrastructure_basics.html' },
               { text: 'Muon Optimizer', link: '/pre-training/muon_optimizer.html' },
               { text: 'Alternating Updates Efficient Transformers', link: '/pre-training/alternating_updates_efficient_transformers.html' },
+              { text: 'LastKV and Cross-Chunk Feedback', link: '/pre-training/lastkv.html' },
               { text: 'Smol Training Playbook Note', link: '/pre-training/smol_training_playbook_infrastructure_note.html' }
             ]
           }
@@ -89,6 +90,7 @@ export default defineConfig({
               { text: '基础设施基础 (Infrastructure Basics)', link: '/zh/pre-training/infrastructure_basics.html' },
               { text: 'Muon 优化器 (Muon Optimizer)', link: '/zh/pre-training/muon_optimizer.html' },
               { text: '交替更新高效 Transformer', link: '/zh/pre-training/alternating_updates_efficient_transformers.html' },
+              { text: 'LastKV 与跨块反馈', link: '/zh/pre-training/lastkv.html' },
               { text: '混合精度 ZERO', link: '/zh/pre-training/mixed_precision_zero.html' },
               { text: '为何低精度训练会失败', link: '/zh/pre-training/why_low_precision_transformer_training_fails_flash_attention.html' },
             ]
