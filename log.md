@@ -40,3 +40,9 @@
 - Assistant identified the paper as a from-scratch study of unified multimodal pretraining using a Transfusion-style decoder-only model with next-token prediction for text and diffusion/flow matching for vision.
 - Assistant highlighted the paper's main claims: RAE-style visual representations can unify understanding and generation, multimodal data shows positive cross-modal synergy with little text interference, general multimodal pretraining naturally yields world-modeling ability, and MoE is a strong scaling architecture because it reconciles vision/language scaling asymmetry.
 - Resume anchor: continue from Sections 3-7, especially why SigLIP/RAE beats VAE, how the authors argue the "modality tax" mostly comes from text-distribution shift, and why MoE helps when vision is more data-hungry than language.
+
+### 2026-12-26
+
+- The user asked to read [Last Layer Key-Value Cache is All You Need](https://openreview.net/pdf?id=7EzHdJarRE) together and keep notes in this repository.
+- Prepared Chinese and English notes on chunk-level feedback, boundary blending, KV storage and the three projection variants. Checked the COLM 2026 ER Workshop PDF against Tables 1 and 7.
+- Resume with Figure 1 and Eqs. 3–8. Trace what the first layer of chunk C reads from A and B, then use Figure 8 to ask what changes if only the final target reads deep history.
